@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VozNova</string>
+    <string name="accessibility_description">Lê em voz alta elementos acessíveis da tela, como textos, botões e itens de listas. O usuário ativa e desativa o serviço nas configurações do Android.</string>
+</resources>
