@@ -44,7 +44,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             setBackgroundColor(0xFF101522.toInt())
         }
         val title = TextView(this).apply {
-            text = "VOZNOVA  •  1.0"
+            text = "VOZNOVA  •  1.1"
             textSize = 28f
             setTextColor(0xFFFFFFFF.toInt())
             gravity = Gravity.CENTER

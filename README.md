@@ -1,4 +1,4 @@
-# VozNova 1.0 — projeto Android nativo
+# VozNova 1.1 — projeto Android nativo
 
 Projeto-fonte Kotlin para abrir no Android Studio e compilar em APK. Gratuito e sem anúncios: não há SDK de publicidade, assinatura, cobrança ou compra no aplicativo neste projeto.
 
@@ -17,6 +17,10 @@ Projeto-fonte Kotlin para abrir no Android Studio e compilar em APK. Gratuito e 
 4. A notificação das 06:00 é um lembrete/boletim local. Não existe servidor de versões, feed remoto de changelog, imagens de novidades, download ou instalação automática de APK. Sem servidor, o aplicativo não consegue saber quais funções novas foram lançadas naquele dia. Alarmes inexatos podem atrasar conforme as políticas de bateria do Android.
 5. O leitor de tela só consegue ler conteúdo que o aplicativo visitado expõe à API de acessibilidade. Não é possível prometer leitura de absolutamente todos os aplicativos ou ignorar proteções do Android.
 6. A ativação do serviço de acessibilidade e a permissão de notificações dependem de autorização do usuário. O aplicativo não contorna restrições do sistema.
+
+## Versão 1.1
+- Identificação visual e metadados atualizados para a versão 1.1.
+- Número interno de versão incrementado para permitir que o Android reconheça esta edição como mais recente que a 1.0, desde que ambas tenham sido assinadas com a mesma chave.
 
 ## Compilar e testar
 - Abra a pasta no Android Studio (AGP 8.7.3 / Kotlin 2.0.21).
