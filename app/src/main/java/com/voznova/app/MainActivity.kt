@@ -96,7 +96,7 @@ class MainActivity : ComponentActivity(), TextToSpeech.OnInitListener {
             }
         })
         root.addView(TextView(this).apply {
-            text = "Gratuito e sem anúncios. O gerador de sons desta compilação cria tons localmente a partir da descrição; não é IA generativa. A geração por IA e a criação de sintetizadores/clonagem de voz exigem modelos e serviço próprios ainda não conectados. Ative manualmente o serviço de acessibilidade nas configurações do Android."
+            text = "Gratuito e sem anúncios. O leitor usa a permissão de Acessibilidade para ler o conteúdo que outros apps disponibilizam ao Android; isso é necessário para sua função. Não pede acesso a SMS, chamadas, contatos, arquivos gerais ou localização. O projeto não declara permissão de Internet. OCR usa apenas a imagem que você escolher. Sons são gerados localmente. Ative manualmente o serviço de acessibilidade nas configurações do Android."
             textSize = 13f
             setTextColor(0xFFB9C7DC.toInt())
             setPadding(0, 20, 0, 0)
